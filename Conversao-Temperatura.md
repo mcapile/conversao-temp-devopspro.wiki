@@ -10,11 +10,4 @@ Projeto Origem:
 https://github.com/KubeDev/conversao-temperatura/tree/main/src
 
 
-Dockerfile
-FROM node
-WORKDIR /app
-COPY package*.json ./
-RUN npm install
-COPY . .
-EXPOSE 8080
-CMD ["node", "server.js"]
+![image](https://user-images.githubusercontent.com/41804695/177861180-e66c9d44-45ec-46df-9c7c-87929bc19265.png)
